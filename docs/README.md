@@ -1,7 +1,38 @@
-# ♟️ SmartChess — The Chess AI That Learns From Every Player
+# SmartChess: The Chess AI That Learns From Every Player
 
-**SmartChess** is a next-generation web chess engine that becomes stronger every day by learning from *both* human players and Stockfish.  
-No login. No signup. Just play — and every move makes the AI smarter.
+## Project Structure
+
+- `frontend/` - Next.js/React web app
+- `backend/` - FastAPI backend (API + game logic)
+- `engine/` - Chess AI inference server
+- `training/` - Model training pipeline
+- `data/` - Datasets and processed data
+- `models/` - Saved model weights
+- `scripts/` - Utility scripts
+- `infra/` - Deployment & cloud configs
+- `docs/` - Documentation
+- `tests/` - Unit & integration tests
+
+## Quick Start
+
+1. Clone repo
+2. Set up `.env`
+3. Run `docker-compose up`
+
+## Features
+
+- Web chess game
+- AI that learns from users
+- Scalable for cloud and local GPU
+- Continuous training pipeline
+
+## Development Order
+
+1. Backend + Frontend basic game
+2. Engine integration
+3. Database storage
+4. Training pipeline
+5. Deployment
 
 ---
 

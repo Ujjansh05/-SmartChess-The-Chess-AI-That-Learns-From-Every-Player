@@ -1,0 +1,13 @@
+# Python requirements for backend and training
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+python-dotenv
+pydantic
+requests
+numpy
+pandas
+scikit-learn
+torch
+chess
